@@ -1,0 +1,19 @@
+name: Deploy to Pufus
+description: Sends your Lua and Luau scripts to a Pufus project
+author: Pufus
+branding:
+  icon: upload-cloud
+  color: red
+inputs:
+  api-key:
+    description: Pufus API key, from a secret
+    required: true
+  config:
+    description: Path of the settings file
+    default: pufus.json
+  dry-run:
+    description: Show what would change and send nothing
+    default: "false"
+runs:
+  using: node24
+  main: index.mjs
